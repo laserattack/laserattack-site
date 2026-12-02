@@ -27,6 +27,7 @@
   --font-size-small: 0.85rem;
   --code-size: 0.95rem;
   --sidebar-width: 11rem;
+  --content-gap: var(--space-section);
   --space-small: 8px;
   --space-medium: 16px;
   --space-large: 24px;
@@ -38,7 +39,8 @@
 
 html { background: var(--color-background); }
 body {
-  margin: var(--space-medium) var(--space-medium) var(--space-medium) max(17.5%, 13rem);
+  margin: var(--content-gap);
+  margin-left: calc(var(--space-medium) + var(--sidebar-width) + var(--content-gap));
   color: var(--color-text);
   font-family: var(--font-family);
   font-size: 16px;
