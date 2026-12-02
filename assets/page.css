@@ -26,7 +26,6 @@
   --font-code: Consolas, "Liberation Mono", monospace;
   --font-size-small: 0.85rem;
   --code-size: 0.95rem;
-  --content-width: 72rem;
   --sidebar-width: 11rem;
   --space-small: 8px;
   --space-medium: 16px;
@@ -39,8 +38,7 @@
 
 html { background: var(--color-background); }
 body {
-  max-width: var(--content-width);
-  margin: var(--space-large) var(--space-medium) var(--space-large) max(17.5%, 13rem);
+  margin: var(--space-medium) var(--space-medium) var(--space-medium) max(17.5%, 13rem);
   color: var(--color-text);
   font-family: var(--font-family);
   font-size: 16px;
@@ -90,14 +88,14 @@ a:focus-visible, button:focus-visible {
 
 .site-sidebar {
   position: fixed;
-  top: 12px;
-  left: 12px;
+  top: var(--space-medium);
+  left: var(--space-medium);
   width: var(--sidebar-width);
-  max-height: calc(100vh - 24px);
+  max-height: calc(100vh - 2 * var(--space-medium));
   overflow-y: auto;
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: var(--space-medium);
 }
 nav {
   padding: var(--space-small);
@@ -378,7 +376,7 @@ th { background: var(--color-inline-code-background); }
   }
   .page-jump { display: none; }
   .site-symbol { height: 2.2em; }
-  body { margin: var(--space-medium) var(--space-medium) var(--space-large); }
+  body { margin: var(--space-medium); }
   nav {
     position: static;
     width: auto;
@@ -387,7 +385,7 @@ th { background: var(--color-inline-code-background); }
     flex-wrap: wrap;
     gap: 4px 12px;
     padding: 6px;
-    margin-bottom: var(--space-large);
+    margin-bottom: var(--space-medium);
   }
   nav a, nav a:visited { display: inline-block; padding: 4px; font-size: 1rem; }
   h1 { font-size: 1.7rem; }
