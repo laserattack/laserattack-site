@@ -19,6 +19,10 @@ overlord Bulovan
 {% for count in (1..site.posts.size) reversed %}{% for category in site.categories %}{% if category[1].size == count %}  - [{{ category[0] }}](/categories/{{ category[0] }}/): {{ category[1].size }}
 {% endif %}{% endfor %}{% endfor %}
 
+Post activity over the last 365 days:
+
+{% include post-activity.html %}
+
 <h1>about me</h1>
 
 - **Nicknames**: `serr`, `laserattack`
