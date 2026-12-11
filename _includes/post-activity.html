@@ -22,7 +22,7 @@
       {%- if day_of_month == '01' -%}
         <span class="post-activity-month" style="grid-column: {{ column }}; grid-row: 1" aria-hidden="true">{{ timestamp | date: '%b' }}</span>
       {%- endif -%}
-      <span class="post-activity-day post-activity-level-{{ level }}" style="grid-column: {{ column }}; grid-row: {{ row }}" data-date="{{ day }}" data-count="{{ count }}" title="{{ day }}: {{ count }} {% if count == 1 %}post{% else %}posts{% endif %}" aria-label="{{ day }}: {{ count }} {% if count == 1 %}post{% else %}posts{% endif %}"></span>
+      <span class="post-activity-day post-activity-level-{{ level }}{% if column > 34 %} post-activity-day-end{% endif %}" style="grid-column: {{ column }}; grid-row: {{ row }}" data-date="{{ day }}" data-count="{{ count }}" aria-label="{% if count == 0 %}No posts{% elsif count == 1 %}1 post{% else %}{{ count }} posts{% endif %} on {{ timestamp | date: '%B %-d' }}"></span>
     {%- endfor -%}
   </div>
 </div>
