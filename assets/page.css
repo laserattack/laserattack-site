@@ -254,7 +254,7 @@ div.highlighter-rouge.has-code-controls pre { padding-top: 51px; }
 .copy-code {
   -webkit-user-select: none;
   user-select: none;
-  left: calc(var(--space-medium) + 1px);
+  left: var(--space-medium);
   padding: 2px 7px;
   border: 1px solid var(--color-border);
   background: var(--color-control-background);
