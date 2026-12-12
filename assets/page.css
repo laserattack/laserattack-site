@@ -167,9 +167,9 @@ img:not(.site-symbol) {
 }
 .post-activity-grid {
   display: grid;
-  grid-template-columns: max-content repeat(53, 12px);
-  grid-template-rows: 1.5em repeat(7, 12px);
-  gap: 3px;
+  grid-template-columns: max-content repeat(53, 11px);
+  grid-template-rows: 1.5em repeat(7, 11px);
+  gap: 4px;
   width: max-content;
 }
 .post-activity-month {
