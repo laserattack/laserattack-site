@@ -98,6 +98,7 @@
         <a class="site-name" href="/" aria-label="Home">{% if page.custom_emblem %}<img class="site-symbol" src="{{ page.custom_emblem | relative_url | escape }}" alt="">{% else %}{% include site-emblem-victory.svg %}{% endif %}</a>
         <span class="site-tagline">laserattack</span>
       </div>
+      {% include copyright.html %}
     </footer>
   </body>
 </html>

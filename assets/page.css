@@ -131,8 +131,9 @@ header {
   align-items: baseline;
   gap: var(--space-small) var(--space-medium);
   margin-top: var(--space-large);
+  margin-bottom: var(--space-large);
 }
-header .site-signature { margin-top: 0; }
+header .site-signature { margin-top: 0; margin-bottom: 0; }
 .site-signature .site-name {
   font-family: Georgia, "Times New Roman", serif;
   font-size: 2rem;
